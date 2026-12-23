@@ -27,37 +27,6 @@ Building pure-Rust desktop apps, MCP servers for AI agents, game-dev tooling, an
 
 ---
 
-### Featured Projects
-
-#### MCP Servers & AI Tooling
-| Project | Stack | Description |
-|---|---|---|
-| [**sculta**](https://github.com/sribalan98/sculta) | Rust | 1.2 MB pure-Rust 3D modeling engine for AI agents — B-rep modeling, CLI, and MCP server |
-| [**graphify-mcp**](https://github.com/sribalan98/graphify-mcp) | Rust | Tree-sitter knowledge-graph MCP server, CLI indexer, and native desktop dashboard |
-| [**godot-mcp**](https://github.com/sribalan98/godot-mcp) | Python / Node | Standalone Godot 4.x MCP Bridge Manager with 149 headless and runtime tools |
-| [**codewalker-mcp**](https://github.com/sribalan98/codewalker-mcp) | C# (.NET) | Desktop control panel and MCP server (HTTP, SSE, stdio) with in-process C# Code Mode for GTA V / CodeWalker |
-| [**discordServer-Mod**](https://github.com/sribalan98/discordServer-Mod) | Python | Terminal MCP bridge for inspecting, backing up, and remodeling Discord servers directly from AI chat |
-| [**Skill-Manager**](https://github.com/sribalan98/Skill-Manager) | Rust | Native Windows desktop utility for managing AI skills, plugins, and Gemini profiles |
-
-#### Desktop Apps & Developer Utilities
-| Project | Stack | Description |
-|---|---|---|
-| [**FiveM-Project-Manager**](https://github.com/sribalan98/FiveM-Project-Manager) | Rust / Dioxus | Pure-Rust desktop control center for FiveM servers, FXServer artifacts, XAMPP monitoring, and embedded txAdmin |
-| [**DeskPulse**](https://github.com/sribalan98/DeskPulse) | Python | Always-on-top Windows glass companion for Quick Notes, multi-image slideshows, and reminders |
-| [**auto-font-installer**](https://github.com/sribalan98/auto-font-installer) | Rust | Automated font installation utility |
-| [**ghostframe-win**](https://github.com/sribalan98/ghostframe-win) | Rust | Windows overlay / frame utility |
-
-#### Game Dev, 3D & Bots
-| Project | Stack | Description |
-|---|---|---|
-| [**open-aim**](https://github.com/sribalan98/open-aim) | JavaScript | VALORANT aim trainer with real maps, recoil patterns, and movement accuracy |
-| [**StudSync**](https://github.com/sribalan98/StudSync) | Python (Blender) | Real-time Roblox Studs (Y-Up) 3D viewport HUD extension for Blender |
-| [**TEMPUS-MLO-Creator**](https://github.com/sribalan98/TEMPUS-MLO-Creator) | JavaScript | MLO creation tooling for GTA V / FiveM |
-| [**code-render-discord-bot**](https://github.com/sribalan98/code-render-discord-bot) | TypeScript | Multi-server Discord bot suite (music, welcome, auto-roles, tickets) with per-guild isolation |
-| [**coderender-portfolio**](https://github.com/sribalan98/coderender-portfolio) | TypeScript | Portfolio web application |
-
----
-
 ### Tech Stack
 
 **Languages**
