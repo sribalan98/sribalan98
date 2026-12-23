@@ -72,14 +72,6 @@ Building pure-Rust desktop apps, MCP servers for AI agents, game-dev tooling, an
 <br />
 
 <div align="center">
-  <a href="https://open.spotify.com/user/31onxz3spztg4kvfcpt4tiaai3su">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=31onxz3spztg4kvfcpt4tiaai3su&unique=true" alt="Spotify recently played" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
   <a href="https://visitorbadge.io/status?path=Sribalan">
     <img src="https://api.visitorbadge.io/api/visitors?path=Sribalan&labelColor=%231c1917&countColor=%230891b2&style=for-the-badge" alt="Profile visitors" />
   </a>
